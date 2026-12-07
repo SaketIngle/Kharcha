@@ -1,0 +1,17 @@
+# Build output
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+__pycache__/
+.venv/
+
+# Secrets: API keys must never be committed
+.env
+*.keystore
+
+# Personal data: real SMS never enter Git
+labelling/private/
+*.jsonl
+!labelling/synthetic_samples.jsonl
